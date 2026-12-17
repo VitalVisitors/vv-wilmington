@@ -1,0 +1,7 @@
+Sample birdsong on this kiosk. Each clip is a four-second excerpt, trimmed and levelled, from an iNaturalist recording.
+
+Northern Cardinal: George Pushkal, https://www.inaturalist.org/observations/78131111, CC BY 4.0
+Tufted Titmouse: Navin Sasikumar, https://www.inaturalist.org/observations/213784644, CC BY 4.0
+White-throated Sparrow: Navin Sasikumar, https://www.inaturalist.org/observations/24238487, CC BY 4.0
+American Goldfinch: Navin Sasikumar, https://www.inaturalist.org/observations/277888658, CC BY 4.0
+Carolina Wren: Navin Sasikumar, https://www.inaturalist.org/observations/213784657, CC BY 4.0
