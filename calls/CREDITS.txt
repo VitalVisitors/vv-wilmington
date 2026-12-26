@@ -1,0 +1,32 @@
+Bird calls played when a bird is tapped on "What You Can See Outside Today".
+Each is the first eight seconds of the matching recording in unit-sound/birdsong-loop (see CREDITS.txt there
+for the link to every original), faded out and levelled.
+
+Public domain or Creative Commons 0: recordings by G. McGrane (Wikimedia Commons) and by TRP, hargissssound
+and kvgarlic (freesound.org).
+Creative Commons Attribution-ShareAlike (3.0 for the black-capped chickadee, 4.0 for the others): black-capped
+chickadee, hairy woodpecker, red-headed woodpecker and northern flicker, recorded by Jonathon Jongsma,
+from xeno-canto by way of Wikimedia Commons. Shortened, faded and levelled.
+
+Added 22 Dec 2026 from iNaturalist (research-grade observations; Creative Commons 0 or Attribution 4.0).
+For each, the clearest eight seconds were kept, faded and levelled; no other change.
+
+Downy Woodpecker           roy pilcher              CC0        https://www.inaturalist.org/observations/280584019  (replaces the earlier recording)
+Pileated Woodpecker        kristinpiston            CC0        https://www.inaturalist.org/observations/248155601  (replaces the earlier recording)
+Red-bellied Woodpecker     Richard Littauer         CC BY 4.0  https://www.inaturalist.org/observations/67598995  (replaces the earlier recording)
+Yellow-bellied Sapsucker   Jamie VanBuskirk         CC BY 4.0  https://www.inaturalist.org/observations/211163944  (replaces the earlier recording)
+Barred Owl                 murl10                   CC0        https://www.inaturalist.org/observations/340694602
+Canada Goose               Chase Harris             CC0        https://www.inaturalist.org/observations/349447221
+Sandhill Crane             Hannah                   CC0        https://www.inaturalist.org/observations/58643069
+Common Grackle             ngoomie                  CC0        https://www.inaturalist.org/observations/207585406
+Winter Wren                Erika Mitchell           CC BY 4.0  https://www.inaturalist.org/observations/84485126
+Red-tailed Hawk            ayden                    CC BY 4.0  https://www.inaturalist.org/observations/283049585
+Red-shouldered Hawk        Dan Horowitz             CC0        https://www.inaturalist.org/observations/370815623
+Brown-headed Nuthatch      Donald Davesne           CC BY 4.0  https://www.inaturalist.org/observations/298125707
+House Sparrow              Sam E                    CC BY 4.0  https://www.inaturalist.org/observations/294598634
+Eastern Bluebird           Cody Stricker            CC BY 4.0  https://www.inaturalist.org/observations/48417099
+Northern Mockingbird       Christopher Cooke        CC BY 4.0  https://www.inaturalist.org/observations/270977496
+Yellow-rumped Warbler      Mirko Schoenitz          CC0        https://www.inaturalist.org/observations/13166024
+
+Taken out 22 Dec 2026 for too much background noise, until better recordings are found: American crow, Canada goose,
+common grackle, cedar waxwing, golden-crowned kinglet, northern cardinal, barred owl, red-bellied woodpecker.
