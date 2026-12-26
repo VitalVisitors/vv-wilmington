@@ -1,15 +1,15 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "sunrise": "07:21",
  "frames": 7,
  "times": [
   "07:05",
   "07:20",
   "07:35",
-  "07:50",
-  "08:05",
-  "08:20",
-  "08:35"
+  "07:45",
+  "08:01",
+  "08:16",
+  "08:31"
  ],
  "place": "Brandywine Creek at Chadds Ford, Pennsylvania",
  "source": "USGS HIVIS camera, Brandywine Creek at Chadds Ford, PA (USGS site 01481000)",
